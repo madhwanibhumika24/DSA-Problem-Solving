@@ -16,4 +16,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0033-search-in-rotated-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0081-search-in-rotated-sorted-array-ii) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
