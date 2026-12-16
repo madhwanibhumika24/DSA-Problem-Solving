@@ -5,8 +5,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0001-two-sum) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0081-search-in-rotated-sorted-array-ii) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0001-two-sum) |
+## Binary Search
+|  |
+| ------- |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0081-search-in-rotated-sorted-array-ii) |
 <!---LeetCode Topics End-->
