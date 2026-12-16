@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0033-search-in-rotated-sorted-array) |
+| [0053-maximum-subarray](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0053-maximum-subarray) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -40,4 +41,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0209-minimum-size-subarray-sum) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
