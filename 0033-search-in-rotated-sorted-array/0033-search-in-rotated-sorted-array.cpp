@@ -12,6 +12,12 @@ public:
         if(nums[mid]==target){
             return mid;
         }
+
+         // Handles duplicates
+            if (nums[low] == nums[mid] && nums[mid] == nums[high]) {
+                low++;
+                high--;
+            }
         // check if left hald is sorted
         else if(nums[low] <= nums[mid]){
 
