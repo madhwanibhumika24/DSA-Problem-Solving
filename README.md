@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0704-binary-search) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Hash Table
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0704-binary-search) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Math
 |  |
 | ------- |
