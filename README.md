@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0209-minimum-size-subarray-sum) |
 | [0485-max-consecutive-ones](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0704-binary-search) |
@@ -36,10 +37,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0189-rotate-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0189-rotate-array) |
 ## Sliding Window
 |  |
 | ------- |
