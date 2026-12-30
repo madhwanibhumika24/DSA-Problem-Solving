@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0283-move-zeroes) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0169-majority-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -66,4 +69,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0278-first-bad-version](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0374-guess-number-higher-or-lower) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/madhwanibhumika24/DSA-Problem-Solving/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
